@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="paper">#F6F1E7</color>
+    <color name="paper_deep">#EFE7D8</color>
+    <color name="surface">#FFFDF7</color>
+    <color name="surface_warm">#FBF6EA</color>
+    <color name="ink">#222D3A</color>
+    <color name="muted">#707984</color>
+    <color name="line">#DDD4C3</color>
+
+    <color name="coral">#D95D39</color>
+    <color name="teal">#2A7F78</color>
+    <color name="mustard">#D9A62E</color>
+    <color name="blue">#3D6E9E</color>
+    <color name="plum">#735A8C</color>
+    <color name="olive">#6E8B3D</color>
+    <color name="brick">#B5543F</color>
+    <color name="slate">#4C6672</color>
+
+    <color name="terminal">#1E2933</color>
+    <color name="terminal_line">#354350</color>
+    <color name="terminal_text">#F3EBDD</color>
+    <color name="terminal_muted">#A6B3BE</color>
+    <color name="terminal_accent">#7FD1C4</color>
+    <color name="terminal_warm">#E9C46A</color>
+    <color name="terminal_green">#8FD3A8</color>
+    <color name="terminal_red">#F08A6B</color>
+
+    <color name="icon_bg">#F3E7CF</color>
+</resources>

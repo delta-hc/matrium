@@ -1,0 +1,40 @@
+[TITLE] DETERMINAN ? MATRIKS A
+[META] A 4?4 ? operasi det(A)
+[MATH] A = [ 4  7  2  1 ]
+[MATH]     [ 3  6  1  0 ]
+[MATH]     [ 2  5  3  1 ]
+[MATH]     [ 1  2  1  4 ]
+[BLANK] 
+[SECTION] ? 1 ? RUMUS
+[MATH] Ekspansi kofaktor sepanjang baris 1:
+[MATH] det(A) = ?(j=1..n) (?1)^(1+j) ? a1j ? det(M1j)
+[NOTE] M1j adalah minor: hapus baris 1 dan kolom j.
+[BLANK] 
+[SECTION] ? 2 ? LANGKAH
+[MATH] j=1 ? minor M11:
+[MATH] M11 = [ 6  1  0 ]
+[MATH]       [ 5  3  1 ]
+[MATH]       [ 2  1  4 ]
+[MATH]   term = (+1) ? 4 ? 48 = 192
+[MATH] j=2 ? minor M12:
+[MATH] M12 = [ 3  1  0 ]
+[MATH]       [ 2  3  1 ]
+[MATH]       [ 1  1  4 ]
+[MATH]   term = (?1) ? 7 ? 26 = ?182
+[MATH] j=3 ? minor M13:
+[MATH] M13 = [ 3  6  0 ]
+[MATH]       [ 2  5  1 ]
+[MATH]       [ 1  2  4 ]
+[MATH]   term = (+1) ? 2 ? 12 = 24
+[MATH] j=4 ? minor M14:
+[MATH] M14 = [ 3  6  1 ]
+[MATH]       [ 2  5  3 ]
+[MATH]       [ 1  2  1 ]
+[MATH]   term = (?1) ? 1 ? 2 = ?2
+[MATH] det(A) = 192 ? 182 + 24 ? 2
+[MATH]        = 32
+[BLANK] 
+[SECTION] ? 3 ? HASIL
+[RESULT] det(A) = 32
+
+ALL CHECKS PASSED: 160
